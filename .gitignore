@@ -1,0 +1,90 @@
+# ==========================================
+# Build / Compilação (Maven / Gradle / Java)
+# ==========================================
+target/
+out/
+build/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ==========================================
+# JavaFX / Scene Builder / Recursos gerados
+# ==========================================
+
+target/jpackage/
+target/image/
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.msi
+*.exe
+
+# ==========================================
+# Hibernate / JPA / Bytecode Enhancement
+# ==========================================
+ehcache/
+hibernate-cache/
+
+*.mv.db
+*.trace.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# IDEs (IntelliJ IDEA, VS Code, Eclipse)
+# ==========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+*.DS_Store
+
+# ==========================================
+# Variáveis de ambiente e segredos
+# ==========================================
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+persistence.xml
+credentials.json
+secrets/
+
+# ==========================================
+# Docker / Dados locais de banco
+# ==========================================
+
+mysql-data/
+postgres-data/
+docker-data/
+
+# ==========================================
+# Certificados / XMLs fiscais de teste (se aplicável)
+# ==========================================
+*.pfx
+*.cer
+nfe-enviadas/
+nfce-enviadas/
